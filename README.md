@@ -111,3 +111,4 @@ java -cp bin GuiIntegrationTest
 - **Stage 1 (Phases 1–5):** Completed and approved
 - **Stage 2 (Phases 6–12 – Java Swing GUI):** Completed
 - **Stage 3 (Phases 13–15 – Final Testing/Bug Fixing, UI Polish, JNNCE Report):** Not started
+# Java-Mini-Project
